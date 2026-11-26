@@ -1,0 +1,54 @@
+{
+  "total_lines": 4001,
+  "capture_window_seconds": 32.545,
+  "top_logcat_tags": {
+    "TimeStats": 3877,
+    "HostConnection": 68,
+    "LayaBox": 46,
+    "adbd": 6,
+    "AppUsageManager": 1,
+    "AppStartReceiver": 1,
+    "sh": 1
+  },
+  "unique_msg_ids_observed": 5,
+  "msg_id_counts": {
+    "1209": 3,
+    "1230": 3,
+    "3035": 3,
+    "3019": 3,
+    "1235": 3
+  },
+  "msg_id_interarrival_seconds": {
+    "1209": {
+      "intervals_count": 2,
+      "min_s": 11.996,
+      "mean_s": 12.068,
+      "max_s": 12.14
+    },
+    "1230": {
+      "intervals_count": 2,
+      "min_s": 11.996,
+      "mean_s": 12.068,
+      "max_s": 12.14
+    },
+    "1235": {
+      "intervals_count": 2,
+      "min_s": 10.0,
+      "mean_s": 10.0,
+      "max_s": 10.001
+    },
+    "3019": {
+      "intervals_count": 2,
+      "min_s": 11.996,
+      "mean_s": 12.068,
+      "max_s": 12.14
+    },
+    "3035": {
+      "intervals_count": 2,
+      "min_s": 11.996,
+      "mean_s": 12.068,
+      "max_s": 12.14
+    }
+  },
+  "frida_frame_count": 0
+}

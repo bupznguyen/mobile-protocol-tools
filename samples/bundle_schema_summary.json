@@ -1,0 +1,59 @@
+{
+  "bundle_metadata": {
+    "file_bytes": 4344663,
+    "decoded_chars": 4344615,
+    "sha256_prefix": "7b092c72ee740250",
+    "laya_cache_header_stripped": true
+  },
+  "framing_signatures": {
+    "two_byte_big_endian_msgid": true,
+    "uses_proto_serialize_binary": true,
+    "uses_msgpack_for_assets": true
+  },
+  "summary": {
+    "total_unique_msg_ids": 1447,
+    "msgid_range": [
+      1201,
+      4603
+    ],
+    "bidirectional_msg_ids": [
+      3888
+    ],
+    "opcode_buckets": {
+      "1000-1999": 19,
+      "2000-2999": 160,
+      "3000-3999": 937,
+      "4000-4999": 331
+    },
+    "c2s": {
+      "total_send_call_sites": 910,
+      "unique_msg_ids": 897,
+      "ids_with_static_fields": 657,
+      "ids_empty_payload": 230,
+      "ids_indirect_payload": 10,
+      "static_field_recovery_rate_pct": 73.24,
+      "total_recovered_field_pairs": 1067,
+      "fields_per_nonempty_msg": {
+        "min": 1,
+        "median": 1,
+        "mean": 1.62,
+        "max": 13
+      }
+    },
+    "s2c": {
+      "total_reg_call_sites": 551,
+      "unique_msg_ids": 551,
+      "matched_handler_bodies": 544,
+      "handler_match_rate_pct": 98.73,
+      "ids_with_static_fields": 362,
+      "static_field_recovery_rate_pct": 65.7,
+      "total_recovered_field_pairs": 846,
+      "fields_per_nonempty_msg": {
+        "min": 1,
+        "median": 1.0,
+        "mean": 2.34,
+        "max": 18
+      }
+    }
+  }
+}

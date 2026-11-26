@@ -1,0 +1,62 @@
+system_server   364     system  mem       REG               8,18     37273     655552 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.vi.apk
+system_server   364     system  mem       REG               8,18     49561     655546 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.en.apk
+system_server   364     system  558r      REG               8,18  69474592     655553 /data/app/~~REDACTED/com.example.client-REDACTED/base.apk
+system_server   364     system  559r      REG               8,18 429648319     655554 /data/app/~~REDACTED/com.example.client-REDACTED/split_AssetsPack.apk
+system_server   364     system  560r      REG               8,18  64270834     655547 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.arm64_v8a.apk
+system_server   364     system  561r      REG               8,18     49561     655546 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.en.apk
+system_server   364     system  562r      REG               8,18     37273     655552 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.vi.apk
+system_server   364     system  563r      REG               8,18     98796     655551 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.xhdpi.apk
+oid.coreservice  1239     system  mem       REG               8,18     49561     655546 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.en.apk
+oid.coreservice  1239     system  mem       REG               8,18     37273     655552 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.vi.apk
+oid.coreservice  1239     system    5r      REG               8,18  69474592     655553 /data/app/~~REDACTED/com.example.client-REDACTED/base.apk
+oid.coreservice  1239     system   62r      REG               8,18 429648319     655554 /data/app/~~REDACTED/com.example.client-REDACTED/split_AssetsPack.apk
+oid.coreservice  1239     system   63r      REG               8,18  64270834     655547 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.arm64_v8a.apk
+oid.coreservice  1239     system   64r      REG               8,18     49561     655546 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.en.apk
+oid.coreservice  1239     system   65r      REG               8,18     37273     655552 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.vi.apk
+oid.coreservice  1239     system   66r      REG               8,18     98796     655551 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.xhdpi.apk
+example.client  2866     u0_aXX  mem       REG               8,18  54994528     655560 /data/app/~~REDACTED/com.example.client-REDACTED/lib/arm64/liblayaair.so
+example.client  2866     u0_aXX  mem       REG               8,18   9236352     655559 /data/app/~~REDACTED/com.example.client-REDACTED/lib/arm64/libc++_shared.so
+example.client  2866     u0_aXX  mem       REG               8,18  10455988     131436 /data/data/com.example.client/LayaCache/appCache/runtimeFont/layabox.ttf
+example.client  2866     u0_aXX  mem   unknown                                         /data/data/com.example.client/app_webview/BrowserMetrics/BrowserMetrics-6ABFB196-B32.pma (deleted)
+example.client  2866     u0_aXX  mem       REG               8,18     49152     131393 /data/data/com.example.client/app_webview/Default/Shared Dictionary/db
+example.client  2866     u0_aXX  mem       REG               8,18     92160     131384 /data/data/com.example.client/app_webview/Default/Web Data
+example.client  2866     u0_aXX  mem       REG               8,18     32768     151397 /data/data/com.example.client/databases/xUtils_http_cookie.db-shm
+example.client  2866     u0_aXX  mem       REG               8,18       308     131363 /data/data/com.example.client/oat/x86_64/Anonymous-DexFile@3726606092.vdex
+example.client  2866     u0_aXX  mem       REG               8,18       156     131362 /data/data/com.example.client/oat/x86_64/Anonymous-DexFile@2280435420.vdex
+example.client  2866     u0_aXX  mem       REG               8,18     37273     655552 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.vi.apk
+example.client  2866     u0_aXX  mem       REG               8,18       136     131361 /data/data/com.example.client/oat/x86_64/Anonymous-DexFile@101897324.vdex
+example.client  2866     u0_aXX  mem       REG               8,18       156     131360 /data/data/com.example.client/oat/x86_64/Anonymous-DexFile@621960385.vdex
+example.client  2866     u0_aXX  mem       REG               8,18     49561     655546 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.en.apk
+example.client  2866     u0_aXX   60r      REG               8,18  69474592     655553 /data/app/~~REDACTED/com.example.client-REDACTED/base.apk
+example.client  2866     u0_aXX   61r      REG               8,18 429648319     655554 /data/app/~~REDACTED/com.example.client-REDACTED/split_AssetsPack.apk
+example.client  2866     u0_aXX   62r      REG               8,18  64270834     655547 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.arm64_v8a.apk
+example.client  2866     u0_aXX   63r      REG               8,18     49561     655546 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.en.apk
+example.client  2866     u0_aXX   64r      REG               8,18     37273     655552 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.vi.apk
+example.client  2866     u0_aXX   65r      REG               8,18     98796     655551 /data/app/~~REDACTED/com.example.client-REDACTED/split_config.xhdpi.apk
+example.client  2866     u0_aXX   99r      REG               8,18       142     156215 /data/data/com.example.client/app_webview/Default/shared_proto_db/metadata/000172.ldb
+example.client  2866     u0_aXX  138u      REG               8,18     12288     131352 /data/data/com.example.client/databases/xUtils_http_cookie.db
+example.client  2866     u0_aXX  143u      REG               8,18         0     139190 /data/data/com.example.client/databases/xUtils_http_cookie.db-wal
+example.client  2866     u0_aXX  144u      REG               8,18     57344     131355 /data/data/com.example.client/databases/com.google.android.datatransport.events
+example.client  2866     u0_aXX  145u      REG               8,18     32768     151397 /data/data/com.example.client/databases/xUtils_http_cookie.db-shm
+example.client  2866     u0_aXX  146u      REG               8,18     12288     131352 /data/data/com.example.client/databases/xUtils_http_cookie.db
+example.client  2866     u0_aXX  147u      REG               8,18         0     139190 /data/data/com.example.client/databases/xUtils_http_cookie.db-wal
+example.client  2866     u0_aXX  154r      REG               8,18  69474592     655553 /data/app/~~REDACTED/com.example.client-REDACTED/base.apk
+example.client  2866     u0_aXX  168u      REG               8,18        23     131374 /data/data/com.example.client/app_webview/webview_data.lock
+example.client  2866     u0_aXX  181u      REG               8,18   4194304     156612 /data/data/com.example.client/app_webview/BrowserMetrics/BrowserMetrics-6ABFB196-B32.pma (deleted)
+example.client  2866     u0_aXX  196w      REG               8,18       259     135923 /data/data/com.example.client/app_webview/Default/shared_proto_db/metadata/LOG
+example.client  2866     u0_aXX  197u      REG               8,18     92160     131384 /data/data/com.example.client/app_webview/Default/Web Data
+example.client  2866     u0_aXX  203w      REG               8,18       142     131364 /data/data/com.example.client/app_webview/Default/Local Storage/leveldb/LOG
+example.client  2866     u0_aXX  204u      REG               8,18         0     131389 /data/data/com.example.client/app_webview/Default/Local Storage/leveldb/LOCK
+example.client  2866     u0_aXX  205w      REG               8,18         0     156658 /data/data/com.example.client/app_webview/Default/Local Storage/leveldb/000111.log
+example.client  2866     u0_aXX  206u      REG               8,18     49152     131393 /data/data/com.example.client/app_webview/Default/Shared Dictionary/db
+example.client  2866     u0_aXX  207w      REG               8,18       240     156659 /data/data/com.example.client/app_webview/Default/Local Storage/leveldb/MANIFEST-000110
+example.client  2866     u0_aXX  210r      REG               8,18       836     131400 /data/data/com.example.client/app_webview/Default/Local Storage/leveldb/000012.ldb
+example.client  2866     u0_aXX  211r      REG               8,18       852     131451 /data/data/com.example.client/app_webview/Default/Local Storage/leveldb/000005.ldb
+example.client  2866     u0_aXX  221u      REG               8,18         0     131420 /data/data/com.example.client/app_webview/Default/shared_proto_db/metadata/LOCK
+example.client  2866     u0_aXX  222r      REG               8,18       124     155589 /data/data/com.example.client/app_webview/Default/shared_proto_db/metadata/000174.ldb
+example.client  2866     u0_aXX  223w      REG               8,18        34     156149 /data/data/com.example.client/app_webview/Default/shared_proto_db/metadata/000175.log
+example.client  2866     u0_aXX  224w      REG               8,18       145     156561 /data/data/com.example.client/app_webview/Default/shared_proto_db/metadata/MANIFEST-000173
+example.client  2866     u0_aXX  226w      REG               8,18       257     131423 /data/data/com.example.client/app_webview/Default/shared_proto_db/LOG
+example.client  2866     u0_aXX  227u      REG               8,18         0     131422 /data/data/com.example.client/app_webview/Default/shared_proto_db/LOCK
+example.client  2866     u0_aXX  228w      REG               8,18        95     156554 /data/data/com.example.client/app_webview/Default/shared_proto_db/000161.log
+example.client  2866     u0_aXX  229w      REG               8,18        52     156603 /data/data/com.example.client/app_webview/Default/shared_proto_db/MANIFEST-000159
