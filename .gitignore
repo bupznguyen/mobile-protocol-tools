@@ -1,0 +1,28 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local environment & raw captures (never commit unsanitized traces or binaries)
+.env
+*.apk
+*.so
+*.tgz
+*.zip
+*.db
+*.ldb
+*.pma
+raw_captures/
+dumps/
+output/
+*.raw.log
+*.pcap
+*.pcapng
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
